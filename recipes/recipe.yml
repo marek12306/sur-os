@@ -92,6 +92,7 @@ modules:
         - glew
         - libinput-utils
         - realtime-setup
+        - fuse-libs
     remove:
       packages:
         - firefox
