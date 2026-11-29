@@ -93,6 +93,8 @@ modules:
         - libinput-utils
         - realtime-setup
         - fuse-libs
+        - mpv
+        - mpv-mpris
     remove:
       packages:
         - firefox
